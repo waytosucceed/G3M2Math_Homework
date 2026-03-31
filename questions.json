@@ -1,0 +1,389 @@
+{
+  "heading": "Homework",
+  "topics": [
+    {
+        "heading": "Addition and Subtraction",
+        "questions": [
+  
+  {
+    "questionNo": 1,
+    "question": "Find the total:<br> 41 + 23 = ______",
+    "input": [""],
+    "answer": ["64"]
+  },
+  {
+    "questionNo": 2,
+    "question": "Add the numbers carefully:<br> 67 + 18 = ______",
+    "input": [""],
+    "answer": ["85"]
+  },
+  {
+    "questionNo": 3,
+    "question": "Oliver says that 45 + 27 equals 62.<br>Is he correct?",
+    "options": [
+      { "text": "Yes" },
+      { "text": "No" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "question": "A magic machine adds 6 to every number that goes in.<br>Complete the table:",
+    "displayType": "table",
+    "input": ["", "", ""],
+    "tableStructure": [
+      ["Rule : Add 6"],
+      ["Input", "Output"],
+      ["5", "INPUT"],
+      ["11", "INPUT"],
+      ["14", "INPUT"]
+    ],
+    "answer": ["11", "17", "20"]
+  },
+  {
+    "questionNo": 5,
+    "question": "Look at how the numbers change in the table:<br><br>Which rule is being used?",
+    "options": [
+      { "text": "Add 16" },
+      { "text": "Subtract 12" },
+      { "text": "Add 8" },
+      { "text": "Subtract 16" }
+    ],
+    "answer": 3,
+    "image": "./assests/images/question/7.png"
+  }
+
+]
+
+                 
+      },
+      {
+        "heading": "Addition and subtraction word problems",
+        "questions": [
+  
+  {
+    "questionNo": 6,
+    "question": "Liam has 58 stickers. His friend gives him 17 more stickers.<br>How many stickers does Liam have in all?",
+    "options": [
+      { "text": "65" },
+      { "text": "74" },
+      { "text": "75" },
+      { "text": "76" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 7,
+    "question": "Ava has 91 apples in a basket. She takes out 46 apples.<br>So, ______ apples are left.",
+    "input": [""],
+    "answer": ["45"]
+  },
+  {
+    "questionNo": 8,
+    "question": "Oliver has 62 marbles. He gets 24 more marbles. There are also 18 crayons on the table.<br>How many marbles does Oliver have in total?",
+    "options": [
+      { "text": "86" },
+      { "text": "80" },
+      { "text": "104" },
+      { "text": "76" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 9,
+    "question": "Find the missing number: <br> ______ + 9 = 18 - 4",
+    "input": [""],
+    "answer": ["5"]
+  },
+  {
+    "questionNo": 10,
+    "question": "Which of the following equations is balanced?",
+    "options": [
+      { "text": "15 + 8 = 12 + 10" },
+      { "text": "15 + 8 = 14 + 8" },
+      { "text": "15 + 8 = 13 + 9" },
+      { "text": "15 + 8 = 11 + 12" }
+    ],
+    "answer": 3
+  }
+
+]
+
+
+             
+      },
+      {
+        "heading": "Measure using objects",
+        "questions": [
+  
+  {
+    "questionNo": 11,
+    "question": "Ava measures the length of a stick using markers placed end to end.<br>How many markers long is the stick?",
+    "options": [
+      { "text": "4 markers" },
+      { "text": "5 markers" },
+      { "text": "7 markers" },
+      { "text": "6 markers" }
+    ],
+    "answer": 3,
+    "image": "./assests/images/question/10.png"
+  },
+  {
+    "questionNo": 12,
+    "question": "Noah measures the length of a table using coins placed side by side.<br><img width = '35%' src = './assests/images/question/12.png'><br>The table is ______ coins long.",
+    "input": [""],
+    "answer": ["7"]
+  },
+  {
+    "questionNo": 13,
+    "question": "Liam measures two ribbons using paper clips.<br>Ribbon A is 7 clips long and Ribbon B is 5 clips long.<br>Which ribbon is longer?",
+    "options": [
+      { "text": "Ribbon A" },
+      { "text": "Ribbon B" },
+      { "text": "Both are equal" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/14.png"
+  },
+  {
+    "questionNo": 14,
+    "question": "A pencil is placed along a ruler starting from 0 cm.<br>What is the length of the pencil?",
+    "options": [
+      { "text": "6 cm" },
+      { "text": "7 cm" },
+      { "text": "8 cm" },
+      { "text": "9 cm" }
+    ],
+    "answer": 3,
+    "image": "./assests/images/question/15.png"
+  },
+  {
+    "questionNo": 15,
+    "question": "Ava places a pencil on a ruler.<br>She says the pencil is 6 cm long.<br>Is she correct?",
+    "options": [
+      { "text": "Yes" },
+      { "text": "No" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/17.png"
+  }
+
+]
+
+           
+      },
+      {
+        "heading": "Measuring length using a number line",
+        "questions": [
+  {
+    "questionNo": 16,
+    "question": "Liam places a pencil on a ruler that does not start at 0 cm.<br>What is the length of the pencil?",
+    "options": [
+      { "text": "4 cm" },
+      { "text": "5 cm" },
+      { "text": "6 cm" },
+      { "text": "9 cm" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/18.png"
+  },
+  {
+    "questionNo": 17,
+    "question": "A marker is placed on a ruler.<br>Fill in the blank boxes to find the length of the marker.<br> <img width = '45%' src = './assests/images/question/20.png' ><br>Length = ______ cm - ______ cm = ______ cm",
+    "input": ["", "", ""],
+    "answer": ["12", "7", "5"]
+  },
+  {
+    "questionNo": 18,
+    "question": "Noah measures three objects using a ruler:<br>Arrange the objects from shortest to longest length.",
+    "options": [
+      { "text": "Key, Blocks, Crayon" },
+      { "text": "Blocks, Key, Crayon" },
+      { "text": "Key, Crayon, Blocks" },
+      { "text": "Blocks, Crayon, Key" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/22.png"
+  },
+  {
+    "questionNo": 19,
+    "question": "A pencil is shown on a number line.<br><img width = '35%' src = './assests/images/question/23.png' ><br>The length of the pencil is ______ units.",
+    "input": [""],
+    "answer": ["6"]
+  },
+  {
+    "questionNo": 20,
+    "question": "A book is shown on a number line.<br>What is the length of the book?",
+    "options": [
+      { "text": "17 units" },
+      { "text": "7 units" },
+      { "text": "5 units" },
+      { "text": "6 units" }
+    ],
+    "answer": 3,
+    "image": "./assests/images/question/24.png"
+  }
+]
+
+
+                 
+      },
+      {
+        "heading": "Identifying Full, Half full, Empty",
+        "questions": [
+  
+  {
+    "questionNo": 21,
+    "question": "Ava looks at two bottles.<br>Which bottle is full?",
+    "options": [
+      {"image": "./assests/images/question/26.png"},
+      { "image": "./assests/images/question/25.png" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 22,
+    "question": "Liam sees a glass with some juice in it.<br><img width = '25%' src = './assests/images/question/27.png' ><br>The glass is ______. (full / half full)",
+    "input": [""],
+    "answer": ["half full"]
+  },
+  {
+    "questionNo": 23,
+    "question": "Noah looks at some jugs.How many jugs are empty?<br><img width = '50%' src = './assests/images/question/28.png' ><br> Number of empty jugs = ______",
+    "input": [""],
+    "answer": ["1"]
+  },
+  {
+    "questionNo": 24,
+    "question": "Oliver compares a jug and a cup.<br>Which one holds more water?",
+    "options": [
+      { "text": "Jug" },
+      { "text": "Cup" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/29.png"
+  },
+  {
+    "questionNo": 25,
+    "question": "Ava sees a small bottle of medicine.<br><img width = '35%' src = './assests/images/question/30.png' ><br>The amount of liquid is measured in ______. (L / mL)",
+    "input": [""],
+    "answer": ["mL"]
+  }
+
+]
+
+              
+      },
+      {
+        "heading": "Identifying weight, width, wider and narrower",
+        "questions": [
+  
+  {
+    "questionNo": 26,
+    "question": "Oliver compares a watermelon and a banana.<br><br>Which object is heavier?",
+    "options": [
+      {"image": "./assests/images/question/31.png"},
+      { "image": "./assests/images/question/32.png" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 27,
+    "question": "Liam compares a chair and a book.<br><img width = '35%' src = './assests/images/question/33.png' ><br>A book is ______ than a chair. (heavier / lighter)",
+    "input": [""],
+    "answer": ["lighter"]
+  },
+  {
+    "questionNo": 28,
+    "question": "Ava sees a bag of rice.<br>Which unit is best to measure its weight?",
+    "options": [
+      { "text": "Kilogram" },
+      { "text": "Gram" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/34.png"
+  },
+  {
+    "questionNo": 29,
+    "question": "Ava looks at two paths in a park.<br>Which path is narrower?",
+    "options": [
+      { "text": "Path A" },
+      { "text": "Path B" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/35.png"
+  },
+  {
+    "questionNo": 30,
+    "question": "Liam compares a road and a footpath.<br>He says the road is wider than the footpath.<br>Is he correct?",
+    "options": [
+      { "text": "True" },
+      { "text": "False" }
+    ],
+    "answer": 0,
+    "image": "./assests/images/question/36.png"
+  }
+
+]},
+
+      {
+        "heading": " Understanding line, rays, interval, open and close shapes",
+        "questions": [
+  {
+    "questionNo": 31,
+    "question": "Ava looks at a rainbow in the sky.<br>What type of line does the rainbow show?",
+    "options": [
+      { "text": "Slanting line" },
+      { "text": "Sleeping line" },
+      { "text": "Standing line" },
+      { "text": "Curved line" }
+    ],
+    "answer": 3,
+    "image": "./assests/images/question/37.png"
+  },
+  {
+    "questionNo": 32,
+    "question": "Liam uses a torch in the dark. The light starts from one point and goes in one direction.<br><img width = '30%' src = './assests/images/question/38.png' ><br>This is called a ______.",
+    "input": [""],
+    "answer": ["ray"]
+  },
+  {
+    "questionNo": 33,
+    "question": "Ava looks at a drawing of a circle.<br>What type of shape is it?",
+    "options": [
+      { "text": "Open shape" },
+      { "text": "Closed shape" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/39.png"
+  },
+  {
+    "questionNo": 34,
+    "question": "Liam looks at a drawing of the letter “U”. He says that it is a closed shape.<br>Is he correct or not?",
+    "options": [
+      { "text": "Yes" },
+      { "text": "No" }
+    ],
+    "answer": 1,
+    "image": "./assests/images/question/40.png"
+  },
+  {
+    "questionNo": 35,
+    "question": "Ava sees a shape with 8 sides.<br>What is the name of this shape?",
+    "options": [
+      { "text": "Hexagon" },
+      { "text": "Heptagon" },
+      { "text": "Octagon" },
+      { "text": "Pentagon" }
+    ],
+    "answer": 2,
+    "image": "./assests/images/question/41.png"
+  }
+
+]
+
+
+                 
+      }
+  ]
+}
